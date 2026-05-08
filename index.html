@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Your ultimate fitness destination. Structured workout plans, nutritional guidance, and a supportive community.">
+    <title>Ultimate Fitness Destination</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">FIT<span>LIFE</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#diet-plans">Diet Plans</a></li>
+                <li><a href="#bmi-calculator">BMI Chart</a></li>
+                <li><a href="login.html" class="nav-btn">Login / Sign Up</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header class="hero" id="home">
+        <div class="container">
+            <h1 class="animate-up">Welcome to Your Ultimate Fitness Destination</h1>
+            <p class="subtitle animate-up delay-1">Where health meets motivation and goals turn into achievements.</p>
+            <a href="#about" class="btn animate-up delay-2">Start Your Journey</a>
+        </div>
+        <div class="hero-bg-effect"></div>
+    </header>
+    <main>
+        <section id="about" class="section about-section">
+            <div class="container fade-in text-center">
+                <h2>Build Strength & End</h2>
+                <p>Welcome to our fitness platform, where health meets motivation and goals turn into achievements. Our
+                    website is designed to help individuals of all fitness levels build strength, improve endurance, and
+                    adopt a healthier lifestyle. Whether you are a beginner starting your fitness journey or an
+                    experienced athlete looking to level up, we provide the right guidance and resources to support you
+                    every step of the way.</p>
+            </div>
+        </section>
+        <section class="section features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="card card-1">
+                        <div class="card-icon">💪</div>
+                        <h3>Structured Workouts</h3>
+                        <p>Our platform offers structured workout plans, expert training tips, and easy-to-follow
+                            exercise guides that can be performed at home or in the gym.</p>
+                        <a href="workouts.html" class="btn"
+                            style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Explore Routines</a>
+                    </div>
+                    <div class="card card-2">
+                        <div class="card-icon">🧘‍♂️</div>
+                        <h3>Balanced Fitness</h3>
+                        <p>We focus on balanced fitness, combining strength training, cardio, flexibility, and recovery
+                            to ensure overall well-being.</p>
+                        <a href="balanced-fitness.html" class="btn"
+                            style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Fitness Guide</a>
+                    </div>
+                    <div class="card card-3">
+                        <div class="card-icon">🥗</div>
+                        <h3>Nutritional Guidance</h3>
+                        <p>In addition, we provide nutritional guidance to help you fuel your body properly and maximize
+                            results.</p>
+                        <a href="nutrition.html" class="btn"
+                            style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Nutrition Guide</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section philosophy-section">
+            <div class="container">
+                <div class="glass-card">
+                    <h2>More Than Physical Appearance</h2>
+                    <p>We believe that fitness is not just about physical appearance — it’s about building confidence,
+                        discipline, and a strong mindset. Our mission is to create a supportive community where members
+                        can track progress, stay motivated, and celebrate achievements together.</p>
+                </div>
+            </div>
+        </section>
+        <section id="diet-plans" class="section diet-section">
+            <div class="container text-center zoom-in">
+                <h2>Custom <span class="highlight">Diet Plans</span></h2>
+                <p>Choose a nutrition blueprint that aligns with your fitness goals and dietary preferences.</p>
+                <div class="features-grid">
+                    <div class="card card-1 text-center">
+                        <div class="card-icon">🍎</div>
+                        <h3>Weight Loss</h3>
+                        <p>Calorie-deficit plans focusing on high volume, low calorie density foods to ensure you feel
+                            full while shedding fat.</p>
+                        <a href="weight-loss.html" class="btn"
+                            style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Create Plan</a>
+                    </div>
+                    <div class="card card-2 text-center">
+                        <div class="card-icon">🥩</div>
+                        <h3>Muscle Gain</h3>
+                        <p>High-protein, caloric surplus plans carefully constructed to maximize muscle hypertrophy and
+                            training recovery.</p>
+                        <a href="muscle-gain.html" class="btn"
+                            style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Create Plan</a>
+                    </div>
+                    <div class="card card-3 text-center">
+                        <div class="card-icon">🥑</div>
+                        <h3>Maintenance & Health</h3>
+                        <p>Balanced macro distribution promoting overall health, sustained energy loops, and enhanced
+                            athletic longevity.</p>
+                        <a href="maintenance.html" class="btn"
+                            style="padding: 10px 20px; font-size: 0.9rem; margin-top: 15px;">Create Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="bmi-calculator" class="section bmi-section">
+            <div class="container">
+                <div class="glass-card bmi-card bmi-chart-card">
+                    <h2>BMI <span class="highlight">Lookup Chart</span> & Calculator</h2>
+                    <p>Use this quick reference chart to find your BMI manually, or use the calculator below for an
+                        exact measurement.</p>
+                    <div class="bmi-chart-wrapper">
+                        <table class="bmi-table">
+                            <thead>
+                                <tr>
+                                    <th>Height / Weight</th>
+                                    <th>50-60 kg</th>
+                                    <th>60-70 kg</th>
+                                    <th>70-80 kg</th>
+                                    <th>80-90 kg</th>
+                                    <th>90-100 kg</th>
+                                    <th>100-110 kg</th>
+                                    <th>110-120 kg</th>
+                                    <th>120-130 kg</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th>190-200 cm</th>
+                                    <td class="uw">12.5</td>
+                                    <td class="uw">15.0</td>
+                                    <td class="uw">17.5</td>
+                                    <td class="nw">20.0</td>
+                                    <td class="nw">22.5</td>
+                                    <td class="ow">25.0</td>
+                                    <td class="ow">27.5</td>
+                                    <td class="ob">30.0</td>
+                                </tr>
+                                <tr>
+                                    <th>180-190 cm</th>
+                                    <td class="uw">13.9</td>
+                                    <td class="uw">16.6</td>
+                                    <td class="nw">19.4</td>
+                                    <td class="nw">22.2</td>
+                                    <td class="nw">24.9</td>
+                                    <td class="ow">27.7</td>
+                                    <td class="ob">30.5</td>
+                                    <td class="ob">33.2</td>
+                                </tr>
+                                <tr>
+                                    <th>170-180 cm</th>
+                                    <td class="uw">15.4</td>
+                                    <td class="nw">18.5</td>
+                                    <td class="nw">21.6</td>
+                                    <td class="nw">24.7</td>
+                                    <td class="ow">27.8</td>
+                                    <td class="ob">30.9</td>
+                                    <td class="ob">34.0</td>
+                                    <td class="ob">37.0</td>
+                                </tr>
+                                <tr>
+                                    <th>160-170 cm</th>
+                                    <td class="uw">17.3</td>
+                                    <td class="nw">20.8</td>
+                                    <td class="nw">24.2</td>
+                                    <td class="ow">27.7</td>
+                                    <td class="ob">31.1</td>
+                                    <td class="ob">34.6</td>
+                                    <td class="ob">38.1</td>
+                                    <td class="ob">41.5</td>
+                                </tr>
+                                <tr>
+                                    <th>150-160 cm</th>
+                                    <td class="nw">19.5</td>
+                                    <td class="nw">23.4</td>
+                                    <td class="ow">27.3</td>
+                                    <td class="ob">31.2</td>
+                                    <td class="ob">35.2</td>
+                                    <td class="ob">39.1</td>
+                                    <td class="ob">43.0</td>
+                                    <td class="ob">46.9</td>
+                                </tr>
+                                <tr>
+                                    <th>140-150 cm</th>
+                                    <td class="nw">22.2</td>
+                                    <td class="ow">26.7</td>
+                                    <td class="ob">31.1</td>
+                                    <td class="ob">35.6</td>
+                                    <td class="ob">40.0</td>
+                                    <td class="ob">44.4</td>
+                                    <td class="ob">48.9</td>
+                                    <td class="ob">53.3</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="bmi-legend">
+                        <ul class="bmi-categories inline">
+                            <li><span class="color-dot dot-blue"></span> Underweight (&lt; 18.5)</li>
+                            <li><span class="color-dot dot-green"></span> Normal (18.5 - 24.9)</li>
+                            <li><span class="color-dot dot-yellow"></span> Overweight (25 - 29.9)</li>
+                            <li><span class="color-dot dot-red"></span> Obese (&ge; 30)</li>
+                        </ul>
+                    </div>
+                    <div class="bmi-calculator"
+                        style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--border);">
+                        <h3>Calculate Your Exact BMI</h3>
+                        <form id="bmi-form" style="max-width: 400px; margin: 20px auto 0;">
+                            <div class="form-group">
+                                <label for="weight">Weight (kg):</label>
+                                <input  id="weight" class="form-control"
+                                    placeholder="e.g. 70">
+                            </div>
+                            <div class="form-group">
+                                <label for="height">Height (cm):</label>
+                                <input  id="height" class="form-control" 
+                                    placeholder="e.g. 175">
+                            </div>
+                            <button type="submit" class="btn" style="width: 100%;">Calculate BMI</button>
+                        </form>
+                        <div id="bmi-result"
+                            style="margin-top: 20px; font-size: 1.5rem; font-weight: bold; min-height: 36px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section cta-section">
+            <div class="container text-center zoom-in">
+                <h2>Simple, Sustainable, Enjoyable</h2>
+                <p>With personalized plans, progress tracking tools, and regular fitness insights, our website aims to
+                    make healthy living simple, sustainable, and enjoyable.</p>
+                <div class="highlight-box">
+                    <p class="highlight-text">Start your journey today and take the first step toward a stronger,
+                        healthier, and more confident version of yourself.</p>
+                    <h3>Your transformation begins here.</h3>
+                </div>
+                <a href="#home" class="btn btn-primary pulse">Join the Community</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Ultimate Fitness Destination. Designed for health, built with passion.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('bmi-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const weight = parseFloat(document.getElementById('weight').value);
+            const heightCm = parseFloat(document.getElementById('height').value);
+            if (weight > 0 && heightCm > 0) {
+                const heightM = heightCm / 100;
+                const bmi = (weight / (heightM * heightM)).toFixed(1);
+                let category = '';
+                let color = '';
+                if (bmi < 18.5) {
+                    category = 'Underweight';
+                    color = '#3498db';
+                } else if (bmi >= 18.5 && bmi <= 24.9) {
+                    category = 'Normal';
+                    color = '#2ecc71';
+                } else if (bmi >= 25 && bmi <= 29.9) {
+                    category = 'Overweight';
+                    color = '#f1c40f';
+                } else {
+                    category = 'Obese';
+                    color = '#e74c3c';
+                }
+                const resultDiv = document.getElementById('bmi-result');
+                resultDiv.innerHTML = `Your BMI is <span style="color: ${color};">${bmi}</span> (${category})`;
+            }
+        });
+    </script>
+</body>
+
+</html>

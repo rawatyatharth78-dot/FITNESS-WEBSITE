@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muscle Gain Plan | Ultimate Fitness</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">FIT<span>LIFE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#diet-plans">Diet Plans</a></li>
+                <li><a href="index.html#bmi-calculator">BMI Chart</a></li>
+                <li><a href="login.html" class="nav-btn">Login / Sign Up</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px;">
+        <section class="section philosophy-section">
+            <div class="container">
+                <div class="glass-card">
+                    <h2>Custom <span class="highlight">Muscle Gain</span> Plan</h2>
+                    <p>Enter your details below to receive a high-protein, caloric surplus plan tailored to maximize muscle hypertrophy and training recovery.</p>
+                    
+                    <form id="diet-form" action="#" method="get" style="margin-top: 40px;">
+                        <div class="form-group">
+                            <label for="current-weight">Current Weight (kg)</label>
+                            <input type="number" id="current-weight" class="form-control" placeholder="e.g., 65" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="target-weight">Target Weight (kg)</label>
+                            <input type="number" id="target-weight" class="form-control" placeholder="e.g., 75" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="workout-frequency">Workout Frequency</label>
+                            <select id="workout-frequency" class="form-control" required>
+                                <option value="" disabled selected>Select days per week</option>
+                                <option value="1-2">1-2 days</option>
+                                <option value="3-4">3-4 days</option>
+                                <option value="5-6">5-6 days</option>
+                                <option value="7">Every day</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="preferences">Dietary Preferences / Allergies</label>
+                            <textarea id="preferences" class="form-control" rows="4" placeholder="e.g., Lactose intolerant, prefer plant-based protein..."></textarea>
+                        </div>
+                        <button type="submit" class="btn pulse" style="margin-top: 20px; width: 100%;">Generate My Plan</button>
+                    </form>
+                </div>
+
+                <div id="plan-result" class="glass-card" style="display: none; margin-top: 40px; text-align: left; padding: 40px;">
+                    <!-- Result will be populated here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Ultimate Fitness Destination. Designed for health, built with passion.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('diet-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const currentWeight = document.getElementById('current-weight').value;
+            const targetWeight = document.getElementById('target-weight').value;
+            const frequency = document.getElementById('workout-frequency').options[document.getElementById('workout-frequency').selectedIndex].text;
+            const prefs = document.getElementById('preferences').value || 'None';
+            
+            // Basic calculation for muscle gain (approximate TDEE + 300)
+            let multiplier = 26; 
+            if(frequency.includes('3-4')) multiplier = 30;
+            else if(frequency.includes('5-6')) multiplier = 33;
+            else if(frequency.includes('Every day')) multiplier = 36;
+            
+            const tdee = Math.round(currentWeight * multiplier);
+            const surplusCalories = tdee + 300;
+            const protein = Math.round(currentWeight * 2.2);
+            const fats = Math.round(currentWeight * 1.0);
+            const carbs = Math.round((surplusCalories - (protein * 4) - (fats * 9)) / 4);
+
+            const resultContainer = document.getElementById('plan-result');
+            resultContainer.style.display = 'block';
+            
+            resultContainer.innerHTML = `
+                <h3 style="color: var(--primary); font-size: 2rem; margin-bottom: 20px; text-align: center;">Your Custom Muscle Gain Plan</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px;">
+                    <div><p><strong>Current Weight:</strong> ${currentWeight} kg</p></div>
+                    <div><p><strong>Target Weight:</strong> ${targetWeight} kg</p></div>
+                    <div><p><strong>Workout Frequency:</strong> ${frequency}</p></div>
+                    <div><p><strong>Preferences:</strong> ${prefs}</p></div>
+                </div>
+                
+                <div style="background: rgba(255,255,255,0.05); padding: 30px; border-radius: 15px; border: 1px solid var(--border);">
+                    <h4 style="margin-bottom: 20px; color: #fff; font-size: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">Daily Nutrition Targets</h4>
+                    <ul style="list-style-type: none; padding: 0; font-size: 1.1rem;">
+                        <li style="margin-bottom: 15px; display: flex; align-items: center;"><span style="font-size: 1.5rem; margin-right: 15px;">🔥</span> <strong>Calories:</strong> <span style="margin-left: auto; color: var(--primary); font-weight: bold;">${surplusCalories} kcal</span></li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center;"><span style="font-size: 1.5rem; margin-right: 15px;">🥩</span> <strong>Protein:</strong> <span style="margin-left: auto;">${protein}g</span></li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center;"><span style="font-size: 1.5rem; margin-right: 15px;">🥑</span> <strong>Fats:</strong> <span style="margin-left: auto;">${fats}g</span></li>
+                        <li style="margin-bottom: 15px; display: flex; align-items: center;"><span style="font-size: 1.5rem; margin-right: 15px;">🍚</span> <strong>Carbs:</strong> <span style="margin-left: auto;">${carbs > 0 ? carbs : 50}g</span></li>
+                    </ul>
+                    <p style="margin-top: 25px; color: var(--text-muted); font-size: 0.95rem;"><em>To build muscle effectively, ensure you are progressively overloading in the gym and consistently hitting your protein target.</em></p>
+                </div>
+            `;
+            
+            resultContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    </script>
+</body>
+</html>
